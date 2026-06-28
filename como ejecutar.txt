@@ -1,0 +1,7 @@
+en la terminal de vscode ejecutar
+
+	g++ main.cpp -o main.exe -lfreeglut -lopengl32 -lglu32
+
+luego abrir el archivo .exe generado en la misma carpeta.
+
+el code toma el main.cpp, lo compila, y el resultado lo guarda como main.exe en la misma carpeta (eso es lo que significa el -o main.exe, "output"). una vez que existe ese .exe, se ejecuta.
